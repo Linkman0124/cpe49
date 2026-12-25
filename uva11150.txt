@@ -1,0 +1,29 @@
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    int n,d;
+    while(cin>>n)
+    {
+        int sum=0;
+      
+        int a=1;
+      
+        while(n>0)
+        {
+            sum+=n;//喝多少可樂
+            a=a+n;//剩餘空瓶
+            n=a/3;//可兌換可樂
+            
+            a=a-n*3;//兌換空瓶
+            
+           
+        }
+   
+    cout<<sum<<endl;
+    }
+  
+    
+    return 0;
+}
